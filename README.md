@@ -1,16 +1,52 @@
-## Hi there 👋
+# Tushar Ray
 
-<!--
-**tushar-k-ray/tushar-k-ray** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science Student · Linux Enthusiast · Aspiring Systems Programmer**
 
-Here are some ideas to get you started:
+I'm a B.Tech Computer Science student interested in understanding computers beyond the surface level.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with Linux, exploring low-level programming, and learning how software interacts with hardware and operating systems.
+
+### Interests
+
+- Systems programming and computer architecture
+- Operating systems and Linux internals
+- Data structures and algorithms
+- Backend development and software engineering
+- Open-source software
+
+### Technologies
+
+**Languages**
+
+`C` · `Python` · `JavaScript`
+
+**Web**
+
+`HTML` · `CSS`
+
+**Tools & Environment**
+
+`Arch Linux` · `Hyprland` · `Git` · `Neovim` · `Bash`
+
+### Currently Learning
+
+- C programming and memory management
+- Data structures and algorithms
+- Operating systems and computer architecture
+- Linux internals
+
+### Projects
+
+I'm working on personal projects to strengthen my programming fundamentals and practical development skills.
+
+[Explore my repositories](https://github.com/tushar-k-ray?tab=repositories)
+
+### GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tushar-k-ray&show_icons=true&hide_border=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tushar-k-ray&layout=compact&hide_border=true&theme=transparent)
+
+---
+
+*Interested in how things work, not just how to use them.*
