@@ -43,9 +43,9 @@ I'm working on personal projects to strengthen my programming fundamentals and p
 
 ### GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tushar-k-ray&show_icons=true&hide_border=true&theme=transparent)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=tushar-k-ray&show_icons=true&hide_border=true&theme=transparent)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tushar-k-ray&layout=compact&hide_border=true&theme=transparent)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=tushar-k-ray&layout=compact&hide_border=true&theme=transparent)
 
 ---
 
