@@ -1,51 +1,47 @@
-# Tushar Ray
+# Tushar Kanti Ray
 
-**Computer Science Student · Linux Enthusiast · Aspiring Systems Programmer**
+**Computer Science Student · Linux & Systems Programming · C & Go**
 
-I'm a B.Tech Computer Science student interested in understanding computers beyond the surface level.
+B.Tech. CSE student at Assam University building low-level systems tools, concurrent network services, and terminal applications on Linux.
 
-I enjoy working with Linux, exploring low-level programming, and learning how software interacts with hardware and operating systems.
+[Portfolio](https://tushar-k-ray.github.io/) · [LinkedIn](https://www.linkedin.com/in/tushar-kanti-ray-361210335/) · [Email](mailto:tusharray01@gmail.com)
 
-### Interests
+### Featured Projects
 
-- Systems programming and computer architecture
-- Operating systems and Linux internals
-- Data structures and algorithms
-- Backend development and software engineering
-- Open-source software
+- **[sysmon](https://github.com/tushar-k-ray/sysmon)** — Linux system & socket monitor TUI in Go reading `/proc` directly, with per-core CPU bars, inode-to-PID socket mapping, process sorting/filtering, and Bubble Tea v2.
+- **[http-server](https://github.com/tushar-k-ray/http-server)** — Concurrent HTTP/1.1 server in C11 using edge-triggered `epoll`, a bounded POSIX worker pool, incremental parsing, persistent connections, and zero-copy `sendfile`.
+- **[ush (`unix-shell`)](https://github.com/tushar-k-ray/unix-shell)** — POSIX-style Unix shell in C11 featuring pipelines, redirections, globbing, per-command arena allocation, job control (`jobs`, `bg`, `fg`), and ASan/UBSan PTY tests.
+- **[url-shortener](https://github.com/tushar-k-ray/url-shortener)** — Web UI and JSON API built with Go's `net/http` and SQLite, using atomic `UPDATE ... RETURNING` for race-free click tracking.
 
-### Technologies
+[Explore all repositories →](https://github.com/tushar-k-ray?tab=repositories)
+
+### Tech Stack
 
 **Languages**
 
-`C` · `Python` · `JavaScript`
+`C (C11)` · `Go` · `Python` · `JavaScript`
 
-**Web**
+**Systems & Web**
 
-`HTML` · `CSS`
+`Linux` · `POSIX` · `SQLite` · `HTML` · `CSS`
 
 **Tools & Environment**
 
-`Arch Linux` · `Hyprland` · `Git` · `Neovim` · `Bash`
+`Arch Linux` · `Hyprland` · `Neovim` · `Bash` · `Git` · `GNU Make` · `ASan/UBSan` · `GitHub Actions`
 
-### Currently Learning
+### Focus
 
-- C programming and memory management
-- Data structures and algorithms
-- Operating systems and computer architecture
-- Linux internals
-
-### Projects
-
-I'm working on personal projects to strengthen my programming fundamentals and practical development skills.
-
-[Explore my repositories](https://github.com/tushar-k-ray?tab=repositories)
+- Systems programming and computer architecture
+- Operating systems and Linux internals
+- Concurrent networking and backend development
+- Open-source software
 
 ### GitHub
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=tushar-k-ray&show_icons=true&hide_border=true&theme=transparent)
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=tushar-k-ray&layout=compact&hide_border=true&theme=transparent)
+<p align="left">
+  <img src="https://github-stats-extended.vercel.app/api?username=tushar-k-ray&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Stats" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tushar-k-ray&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" height="165" />
+</p>
 
 ---
 
