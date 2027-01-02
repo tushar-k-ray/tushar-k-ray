@@ -1,3 +1,5 @@
+![Tushar Kanti Ray profile banner](docs/banner.png)
+
 # Tushar Kanti Ray
 
 **Computer Science Student · Linux & Systems Programming · C & Go**
